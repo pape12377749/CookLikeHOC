@@ -39,3 +39,4 @@ Star History
 
 [![Star History Chart](https://api.star-history.com/svg?repos=Gar-b-age/CookLikeHOC&type=Date)](https://star-history.com/#Gar-b-age/CookLikeHOC&Date)
 
+Contributed small doc fix — thanks!
